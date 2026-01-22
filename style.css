@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  line-height: 1.7;
+  color: #333;
+  background: #fafafa;
+  text-align: center;
+}
+.header {
+  background: linear-gradient(black);
+  color: black;
+  padding: 60px 20px;
+}
+
+.subtitle {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #fff;
+  margin-bottom: 20px;
+}
+.section {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.bg-light {
+  background: #f1f5f9;
+}
+
+h2 {
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #222;
+}
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.skills span {
+  background: #6a5acd;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-size: 14px;
+  transition: transform 0.3s;
+}
+
+.skills span:hover {
+  transform: scale(1.05);
+  color: white;
+}
+
+.list {
+  list-style: none;
+  font-size: 17px;
+}
+
+.list li {
+  margin: 10px 0;
+}
+.about {
+  max-width: 700px;
+  margin: auto;
+  font-size: 17px;
+}
+a {
+  color: #4facfe;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
